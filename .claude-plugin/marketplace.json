@@ -1,0 +1,11 @@
+{
+  "name": "naija-payments",
+  "owner": { "name": "Pamilerin Idowu" },
+  "plugins": [
+    {
+      "name": "naija-payments",
+      "source": "./",
+      "description": "Integrate Paystack, Flutterwave and Monnify in Python safely."
+    }
+  ]
+}

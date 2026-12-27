@@ -1,0 +1,9 @@
+{
+  "name": "naija-payments",
+  "version": "0.1.0",
+  "description": "Teaches your coding assistant to integrate Paystack, Flutterwave and Monnify in Python safely.",
+  "author": { "name": "Pamilerin Idowu", "url": "https://pamilerin.com" },
+  "repository": "https://github.com/PamilerinId/naija-payments",
+  "license": "MIT",
+  "keywords": ["paystack", "flutterwave", "monnify", "nigeria", "payments"]
+}

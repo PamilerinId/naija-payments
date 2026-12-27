@@ -1,0 +1,21 @@
+# Publishes to PyPI when you publish a GitHub release. No token needed: add this
+# repo as a trusted publisher on PyPI first (workflow: release.yml, environment: pypi).
+name: Release
+on:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync && uv run pytest
+      - run: uv build
+      - uses: pypa/gh-action-pypi-publish@release/v1
